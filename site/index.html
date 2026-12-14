@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#121212">
+  <title>صَرح (SARH) — دار عطورٍ شرقية فاخرة · حضورٌ يُخلّد</title>
+  <meta name="description" content="دار صَرح للعطور (SARH) — سبعة عطور شرقية فاخرة بتركيز زيوت عطرية 20% وثبات 8–16 ساعة في زجاجات دائرية بأغطية خشبية بأحجام 50ml و 100ml.">
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="دار صَرح للعطور — SARH Maison de Parfum">
+  <meta property="og:description" content="سبعة عطور فاخرة: إرْث، مِزْن، غَسَق، طَيْف، جَمْر، لُجّ، نَجْد. تركيز 20% وثبات 8–16 ساعة.">
+  <meta property="og:image" content="assets/brand/maison-campaign.webp">
+  <meta property="og:locale" content="ar_AR">
+
+  <!-- Icons -->
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/icons/favicon-64.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+
+  <!-- Luxury Arabic & Latin Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Tajawal:wght@300;400;500;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- ====================================================================
+       HEADER
+       ==================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link" aria-label="SARH Home">
+        <img src="assets/brand/seal-gold.svg" alt="ختم دار صَرح" class="brand-seal" width="42" height="42">
+        <span class="brand-text">
+          <span class="brand-ar">صَرح</span>
+          <span class="brand-en">SARH · PARFUM</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#collection" data-i18n="navCollection">المجموعة السباعية</a>
+        <a href="#scent-finder" data-i18n="navQuiz">مستشار العطر</a>
+        <a href="#craftsmanship" data-i18n="navCraft">الحرفية</a>
+        <a href="#corporate" data-i18n="navCorporate">هدايا الشركات</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="lang-toggle" id="langToggle" aria-label="Switch to English">EN</button>
+        <button type="button" class="cart-btn" id="openCartBtn" aria-label="Shopping Bag">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <path d="M6 7h12l1 13H5L6 7z"/>
+            <path d="M9 7V5a3 3 0 0 1 6 0v2"/>
+          </svg>
+          <span class="cart-label" data-i18n="navCart">السلة</span>
+          <span class="cart-badge" id="cartCount">0</span>
+        </button>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M3 6h18M3 12h18M3 18h18"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ====================================================================
+       HERO
+       ==================================================================== -->
+  <main id="top">
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="assets/brand/maison-campaign.webp" alt="">
+      </div>
+
+      <div class="container">
+        <div class="hero-grid">
+          <div class="hero-copy">
+            <span class="hero-kicker" data-i18n="heroKicker">دار عطور فاخرة · MAISON DE PARFUM</span>
+            <div class="hero-title-wrap">
+              <h1 class="hero-title" data-i18n="heroTitle">صَرح</h1>
+              <span class="hero-latin-mark">S · A · R · H</span>
+            </div>
+            <p class="hero-subtitle" data-i18n="heroSubtitle">حضورٌ يُخلّد في الذاكرة</p>
+            <p class="hero-desc" data-i18n="heroDesc">
+              سبعُ تركيباتٍ نادرة بتركيز زيوت عطرية ٢٠٪ وتعتيقٍ هادئ، في زجاجات دائرية فاخرة بأغطية خشبية طبيعية تمنحك ثباتاً يدوم من ٨ إلى ١٦ ساعة.
+            </p>
+            <div class="hero-ctas">
+              <a href="#collection" class="btn btn-gold" data-i18n="heroCtaPrimary">اكتشف العطور السبعة</a>
+              <a href="#scent-finder" class="btn btn-outline" data-i18n="heroCtaSecondary">اعرف عطرك في ٣ أسئلة</a>
+            </div>
+          </div>
+
+          <div class="hero-showcase">
+            <div class="hero-frame">
+              <img src="assets/brand/seal-gold.svg" alt="SARH Gold Seal" class="hero-seal-float" width="86" height="86">
+              <img src="assets/perfumes/jamr.webp" alt="SARH Luxury Perfume Bottle with Wooden Cap" width="832" height="1248">
+              <div class="hero-frame-badge">
+                <div>
+                  <strong>Eau de Parfum Intense · 20%</strong>
+                  <span>50ml &amp; 100ml · Circular Wood-Cap Flacon</span>
+                </div>
+                <span style="color:var(--gold-bright);font-weight:700;font-size:.9rem">8–16h</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-stats reveal">
+          <div class="stat-item">
+            <span class="stat-val" dir="ltr">20%</span>
+            <span class="stat-lbl" data-i18n="statConcentrationLabel">تركيز زيوت عطرية</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-val" dir="ltr">8–16h</span>
+            <span class="stat-lbl" data-i18n="statLongevityLabel">ساعة ثبات وفوحان</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-val" dir="ltr">50 / 100ml</span>
+            <span class="stat-lbl" data-i18n="statSizesLabel">أحجام الزجاجة الدائرية</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-val" dir="ltr">07</span>
+            <span class="stat-lbl" data-i18n="statCollectionLabel">عطور حصرية معتمدة</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         THE 7 APPROVED PERFUMES COLLECTION
+         ==================================================================== -->
+    <section class="section" id="collection">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="collectionKicker">THE SEVEN SIGNATURES · المجموعة الكاملة</span>
+          <h2 class="section-title" data-i18n="collectionTitle">سبعُ حكاياتٍ تُروى بالعطر</h2>
+          <p class="section-lead" data-i18n="collectionLead">
+            اختر حجمك المفضل (50ml أو 100ml) وأضف مباشرة إلى السلة لإتمام طلبك عبر واتساب بضغطة زر.
+          </p>
+          <div class="gold-divider"></div>
+        </div>
+
+        <div class="collection-bar">
+          <div class="filter-pills" role="tablist" aria-label="Filter Fragrances">
+            <button type="button" class="filter-pill active" data-filter="all" data-i18n="filterAll">الكل (٧)</button>
+            <button type="button" class="filter-pill" data-filter="oriental" data-i18n="filterOriental">شرقي ودافئ</button>
+            <button type="button" class="filter-pill" data-filter="evening" data-i18n="filterEvening">مسائي وملكي</button>
+            <button type="button" class="filter-pill" data-filter="fresh" data-i18n="filterFresh">منعش ونهاري</button>
+            <button type="button" class="filter-pill" data-filter="signature" data-i18n="filterSignature">توقيع وهدايا</button>
+          </div>
+
+          <div class="currency-switch">
+            <span data-i18n="currencyLabel">العملة:</span>
+            <div class="curr-group" role="group" aria-label="Currency">
+              <button type="button" class="curr-btn active" data-curr="TRY">TRY</button>
+              <button type="button" class="curr-btn" data-curr="USD">USD</button>
+              <button type="button" class="curr-btn" data-curr="SAR">SAR</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="perfume-grid" id="perfumeGrid"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         INTERACTIVE SCENT FINDER QUIZ (3 QUESTIONS)
+         ==================================================================== -->
+    <section class="section section-burgundy" id="scent-finder">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="quizKicker">SCENT FINDER · مستشار صَرح</span>
+          <h2 class="section-title" data-i18n="quizTitle">اكتشف العطر الذي يشبهك</h2>
+          <p class="section-lead" data-i18n="quizLead">
+            أجب عن ٣ أسئلة سريعة لنرشّح لك العطر الأنسب من مجموعة صَرح السباعية مع شرح نوتاته العطرية.
+          </p>
+          <div class="gold-divider"></div>
+        </div>
+
+        <div class="quiz-shell reveal" id="quizShell" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         CRAFTSMANSHIP & HERITAGE GALLERY
+         ==================================================================== -->
+    <section class="section section-dark" id="craftsmanship">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-kicker" data-i18n="craftKicker">SAVOIR-FAIRE · معايير دار صَرح</span>
+          <h2 class="section-title" data-i18n="craftTitle">لا اختصار في الفخامة</h2>
+          <div class="gold-divider"></div>
+        </div>
+
+        <div class="craft-quote-box reveal">
+          <p class="craft-quote" data-i18n="craftQuote">«المسافةُ بين الذئبِ والفريسة، ليست مسافةَ قوّة. هي مسافةُ وعي.»</p>
+          <p class="craft-story" data-i18n="craftStory">
+            في دار صَرح، نؤمن أن العطر ليس مجرّد رائحة عابرة، بل بناءٌ راسخٌ من الذاكرة والهيبة. تُوزن كلّ دفعةٍ بالغرام، وتُعتّق على مهل لأسابيع قبل تعبئتها في زجاجاتنا الدائرية الفاخرة ذات الأغطية الخشبية الطبيعية.
+          </p>
+        </div>
+
+        <div class="pillars-grid reveal">
+          <div class="pillar-card">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 3C9 7.5 6 11 6 14.5a6 6 0 0 0 12 0C18 11 15 7.5 12 3z"/></svg>
+            </div>
+            <h3 data-i18n="pillar1Title">تركيز ٢٠٪ نقي</h3>
+            <p data-i18n="pillar1Desc">نسبة زيوت عطرية فاخرة تمنحك عمقاً حقيقياً وثباتاً يمتد من ٨ إلى ١٦ ساعة دون حدّة مزعجة.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="6" r="3"/><rect x="7" y="10" width="10" height="11" rx="4"/></svg>
+            </div>
+            <h3 data-i18n="pillar2Title">زجاجات دائرية وغطاء خشبي</h3>
+            <p data-i18n="pillar2Desc">تصميم زجاجي دائري ثقيل بغطاء من خشب الجوز الطبيعي وعنق ذهبي عتيق بأحجام 50ml و 100ml.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+            </div>
+            <h3 data-i18n="pillar3Title">تعتيق بطيء ٢١ يوماً</h3>
+            <p data-i18n="pillar3Desc">لا تخرج أي قارورة قبل أن تنضج وتتناغم طبقاتها الثلاث على الورق والقماش والجلد.</p>
+          </div>
+          <div class="pillar-card">
+            <div class="pillar-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><rect x="3" y="8" width="18" height="13" rx="1.5"/><path d="M12 8v13M3 12h18"/></svg>
+            </div>
+            <h3 data-i18n="pillar4Title">عينة هدية مع كل طلب</h3>
+            <p data-i18n="pillar4Desc">نرفق مع طلبك عيّنة تجربة من عطرٍ آخر من المجموعة لتكتشف حكايتك القادمة.</p>
+          </div>
+        </div>
+
+        <div class="heritage-gallery reveal">
+          <figure class="heritage-card">
+            <img src="assets/brand/maison-campaign.webp" alt="SARH Nocturne Collection" loading="lazy" width="1672" height="941">
+            <figcaption class="heritage-caption" data-i18n="heritageCaption1">مجموعة صَرح الليلية — تباين الفحم والذهب العتيق</figcaption>
+          </figure>
+          <figure class="heritage-card">
+            <img src="assets/brand/maison-desert.webp" alt="SARH Desert Heritage Collection" loading="lazy" width="1672" height="941">
+            <figcaption class="heritage-caption" data-i18n="heritageCaption2">جذور الصحراء والأصالة العربية في كل قطرة</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ====================================================================
+         CORPORATE GIFTING & BESPOKE ORDERS
+         ==================================================================== -->
+    <section class="section section-burgundy" id="corporate">
+      <div class="container">
+        <div class="corp-grid">
+          <div class="reveal">
+            <span class="section-kicker" data-i18n="corpKicker">BESPOKE &amp; CORPORATE · هدايا الشركات والمناسبات</span>
+            <h2 class="section-title" style="text-align:start" data-i18n="corpTitle">هدايا تليق بعلامتك ومناسباتك الكبرى</h2>
+            <p class="section-lead" data-i18n="corpDesc">
+              نُجهّز هدايا كبار الشخصيات، المؤسسات، وتوزيعات الأعراس الفاخرة بعلب سوداء مذهّبة وإمكانية تخصيص الشعار أو الاسم مع أسعار خاصة للكميات.
+            </p>
+
+            <div class="corp-features">
+              <div class="corp-feat">
+                <span class="corp-feat-num">01</span>
+                <div>
+                  <h4 data-i18n="corpFeat1Title">تغليف ملكي بالختم الذهبي</h4>
+                  <p data-i18n="corpFeat1Desc">علب فاخرة مطفية باللون الأسود الفحمي ومختومة بختم صَرح الذهبي.</p>
+                </div>
+              </div>
+              <div class="corp-feat">
+                <span class="corp-feat-num">02</span>
+                <div>
+                  <h4 data-i18n="corpFeat2Title">تخصيص الشعار والبطاقات</h4>
+                  <p data-i18n="corpFeat2Desc">إضافة شعار شركتك أو إهداء خاص مطبوع بالذهب العتيق للطلبات من ٢٥ زجاجة فأكثر.</p>
+                </div>
+              </div>
+              <div class="corp-feat">
+                <span class="corp-feat-num">03</span>
+                <div>
+                  <h4 data-i18n="corpFeat3Title">أسعار حصرية للكميات</h4>
+                  <p data-i18n="corpFeat3Desc">خصومات متدرّجة للطلبات الخاصة تبدأ من ١٠ زجاجات مع أولوية تجهيز وشحن.</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="corp-form-card reveal">
+            <h3 data-i18n="corpFormTitle">اطلب عرض سعر خاص عبر واتساب</h3>
+            <form id="corporateForm">
+              <div class="form-grid">
+                <div class="field full">
+                  <label for="corpName" data-i18n="corpNameLabel">اسم الشركة أو المناسبة</label>
+                  <input type="text" id="corpName" required data-i18n-placeholder="corpNamePh" placeholder="مثال: شركة الأفق / حفل زفاف...">
+                </div>
+                <div class="field">
+                  <label for="corpContact" data-i18n="corpContactLabel">اسمك الكريم</label>
+                  <input type="text" id="corpContact" required data-i18n-placeholder="corpContactPh" placeholder="الاسم الكامل">
+                </div>
+                <div class="field">
+                  <label for="corpCity" data-i18n="corpCityLabel">المدينة / الدولة</label>
+                  <input type="text" id="corpCity" required data-i18n-placeholder="corpCityPh" placeholder="مثال: إسطنبول / الرياض / دبي...">
+                </div>
+                <div class="field">
+                  <label for="corpQty" data-i18n="corpQtyLabel">الكمية التقديرية</label>
+                  <select id="corpQty"></select>
+                </div>
+                <div class="field">
+                  <label for="corpSize" data-i18n="corpSizeLabel">الحجم المفضّل</label>
+                  <select id="corpSize"></select>
+                </div>
+                <div class="field full">
+                  <label for="corpNotes" data-i18n="corpNotesLabel">تفاصيل إضافية (اختياري)</label>
+                  <textarea id="corpNotes" data-i18n-placeholder="corpNotesPh" placeholder="العطور المفضلة، موعد المناسبة، طلب نقش مخصص..."></textarea>
+                </div>
+                <div class="field full">
+                  <button type="submit" class="btn btn-wa btn-block">
+                    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24z"/></svg>
+                    <span data-i18n="corpSubmit">إرسال طلب الهدايا عبر واتساب</span>
+                  </button>
+                </div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ====================================================================
+       FOOTER
+       ==================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <img src="assets/brand/word-gold.svg" alt="دار صَرح للعطور SARH" class="footer-brand-logo" width="148" height="88">
+          <p class="footer-tagline" data-i18n="footerTagline">دار عطور شرقية فاخرة · حضورٌ يُخلّد</p>
+          <p class="footer-note" data-i18n="footerNote">تركيز ٢٠٪ · زجاجات دائرية بأغطية خشبية · 50ml و 100ml</p>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footerQuickLinks">روابط سريعة</h4>
+          <div class="footer-links">
+            <a href="#collection" data-i18n="navCollection">المجموعة السباعية</a>
+            <a href="#scent-finder" data-i18n="navQuiz">مستشار العطر</a>
+            <a href="#craftsmanship" data-i18n="navCraft">الحرفية</a>
+            <a href="#corporate" data-i18n="navCorporate">هدايا الشركات</a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4 data-i18n="footerConnect">تواصل مباشر</h4>
+          <div class="footer-links">
+            <a href="https://wa.me/905015496017" target="_blank" rel="noopener">
+              <span data-i18n="footerWaLabel">واتساب الطلبات المباشر</span> · <bdi dir="ltr">+90 501 549 60 17</bdi>
+            </a>
+            <a href="https://instagram.com/sarh.08.12" target="_blank" rel="noopener">
+              <span data-i18n="footerIgLabel">إنستغرام الرسمي</span> · <bdi dir="ltr">@sarh.08.12</bdi>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span data-i18n="footerRights">© 2026 دار صَرح للعطور (SARH). جميع الحقوق محفوظة · قيصري، تركيا.</span>
+        <span dir="ltr">SARH · MAISON DE PARFUM · MMXXVI</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ====================================================================
+       PERFUME DETAIL MODAL
+       ==================================================================== -->
+  <div class="modal-backdrop" id="perfumeModal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close">✕</button>
+      <div id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- ====================================================================
+       SHOPPING CART DRAWER (DIRECT WHATSAPP CHECKOUT)
+       ==================================================================== -->
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping Bag">
+    <div class="drawer-head">
+      <h2 data-i18n="cartTitle">سلة مشترياتك</h2>
+      <button type="button" class="modal-close" style="position:static" id="closeCartBtn" aria-label="Close">✕</button>
+    </div>
+
+    <div class="drawer-body">
+      <div id="cartItems" style="display:flex;flex-direction:column;gap:12px"></div>
+
+      <div class="cart-checkout-box" id="cartCheckoutWrap">
+        <h3 data-i18n="cartCustomerTitle">بيانات إتمام الطلب</h3>
+        <div class="cart-error" id="cartError" role="alert"></div>
+        <div class="field">
+          <label for="custName" data-i18n="cartNameLabel">الاسم الكامل *</label>
+          <input type="text" id="custName" autocomplete="name" data-i18n-placeholder="cartNamePh" placeholder="اكتب اسمك الكريم">
+        </div>
+        <div class="field">
+          <label for="custCity" data-i18n="cartCityLabel">المدينة والحي *</label>
+          <input type="text" id="custCity" autocomplete="address-level2" data-i18n-placeholder="cartCityPh" placeholder="مثال: إسطنبول - باشاك شهير / قيصري...">
+        </div>
+        <div class="field">
+          <label for="custNote" data-i18n="cartNoteLabel">ملاحظات أو تغليف هدية (اختياري)</label>
+          <textarea id="custNote" rows="2" data-i18n-placeholder="cartNotePh" placeholder="هل الطلب هدية؟ اكتب العبارة أو أي ملاحظة..."></textarea>
+        </div>
+      </div>
+    </div>
+
+    <div class="drawer-foot" id="cartDrawerFoot">
+      <div class="subtotal-row">
+        <span data-i18n="cartSubtotal">المجموع التقديري</span>
+        <strong id="cartSubtotalVal" dir="ltr">0</strong>
+      </div>
+      <button type="button" class="btn btn-wa btn-block" id="cartWaBtn">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24z"/></svg>
+        <span data-i18n="cartWaBtn">إتمام الطلب عبر واتساب بضغطة زر</span>
+      </button>
+      <button type="button" class="btn btn-outline btn-sm btn-block" id="cartCopyBtn" data-i18n="cartCopyBtn">نسخ تفاصيل الطلب</button>
+    </div>
+  </aside>
+
+  <!-- Floating Direct WhatsApp Button -->
+  <div class="fab-stack">
+    <a href="https://wa.me/905015496017" class="fab-btn fab-wa" target="_blank" rel="noopener" aria-label="WhatsApp SARH">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M.057 24l1.687-6.163a11.867 11.867 0 01-1.587-5.945C.16 5.335 5.495 0 12.05 0a11.82 11.82 0 018.413 3.488 11.82 11.82 0 013.48 8.414c-.003 6.557-5.338 11.892-11.893 11.892a11.9 11.9 0 01-5.688-1.448L.057 24zM6.597 20.13c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884a9.82 9.82 0 001.515 5.26l-.999 3.648 3.973-.607zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/></svg>
+    </a>
+  </div>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

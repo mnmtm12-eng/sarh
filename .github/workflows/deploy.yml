@@ -1,0 +1,48 @@
+# نشر تلقائي دائم ومجاني ($0 مدى الحياة) لموقع دار صَرح للعطور (SARH) على GitHub Pages.
+# كل تعديل يُدفع على فرع main ينشر مجلد site/ تلقائياً خلال أقل من دقيقة بدون أي تجديد شهري.
+name: Deploy SARH to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch: {}
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Verify static storefront files exist
+        run: |
+          test -f site/.nojekyll
+          test -f site/index.html
+          test -f site/styles.css
+          test -f site/data.js
+          test -f site/app.js
+          ls -lh site/assets/perfumes/*.webp
+
+      - name: Setup Pages
+        uses: actions/configure-pages@v5
+
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v4
